@@ -32,4 +32,4 @@ Paleta de cores personalizada e gradiente animado
 
 Faça o download ou clone o repositório: https://github.com/httpkmile/controlededadosplanet.git
 
-![Preview do projeto](./assets/preview.png)
+![Preview do projeto](./src/assets/preview.png)
