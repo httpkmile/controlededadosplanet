@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&display=swap");
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(#8331de, #000000, #220d3a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Baloo 2", sans-serif;
+}
+
+/* Retângulo da esquerda (mascote) */
+.retangulo2 {
+  width: 360px;
+  height: 750px;
+  background: linear-gradient(to bottom, #f5f5f5, #e1e1e1);
+  border-radius: 80px 80px 0px 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mascote {
+  width: 110%;
+  height: auto;
+}
+
+/* Retângulo da direita (login) */
+.retangulo {
+  width: 360px;
+  height: 750px;
+  background: linear-gradient(to bottom, #8331de, #220d3a);
+  border-radius: 0px 80px 80px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Bloco principal do formulário */
+.inputspai {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 75%;
+  top: 100px;
+}
+
+/* Logo */
+.imglogo {
+  position: absolute;
+  width: 150%;
+  bottom: 80%;
+}
+
+/* Títulos */
+.titulos {
+  color: white;
+  text-align: center;
+}
+
+.titulos h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  font-family: "Baloo 2", sans-serif;
+}
+
+.titulos h2 {
+  margin: 5px 0 20px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  font-family: "Baloo 2", sans-serif;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+  width: 250px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 50px;
+  outline: none;
+  font-family: "Baloo 2", sans-serif;
+}
+
+::placeholder {
+  color: rgba(0, 0, 0, 0.6);
+  font-weight: 600;
+}
+
+/* Checkbox */
+label {
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+/* Botão */
+.ENTRE {
+  width: 250px;
+  padding: 12px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(to right, #8331de, #ffffff);
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "Baloo 2", sans-serif;
+}
+
+.ENTRE:hover {
+  transform: scale(1.05);
+}
+
+/* Link Esqueci minha senha */
+.remember {
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+
+  margin-top: 5px;
+}
+
+.remember:hover {
+  text-decoration: underline;
+}
+
+.olho, .icone {
+  position: absolute;
+  margin-left: 85%;
+  margin-bottom: 6%;
+  background: none;
+  border: none;
+  width: 20px;
+  cursor: pointer;
+}
+
+.containerpai {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0px; /* ajuste se quiser espaço entre os dois blocos */
+}
